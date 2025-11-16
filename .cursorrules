@@ -1,0 +1,69 @@
+# SawBot Pro - Cursor AI Development Rules
+
+## Project Overview
+- Lightweight drawing automation desktop app using Tauri
+- Discord-inspired modern UI with React + TypeScript
+- Rust backend for image processing and mouse automation
+- Target: <15MB bundle, <500ms startup, <50MB RAM
+
+## Technology Stack
+- Frontend: React 18, TypeScript, TailwindCSS, Lucide Icons
+- Backend: Rust, Tauri 2.0, enigo, image crate
+- Build: Vite, npm
+
+## Code Style
+### TypeScript/React
+- Use functional components with hooks only
+- Strict TypeScript mode always enabled
+- Descriptive variable names (concise in loops: i, j, x, y)
+- No prop-types, use TypeScript interfaces
+- Comments only for complex logic
+
+### Rust
+- Use clippy warnings
+- Comprehensive error handling with Result<T, E>
+- Async/await for I/O operations
+- Document public functions
+- Use meaningful variable names
+
+## UI/UX Guidelines
+- NO EMOJIS in UI - Use Lucide React icons only
+- Dark mode by default (#2b2d31 background)
+- Purple accent (#5865f2)
+- Rounded corners: 8px minimum, 16px for cards
+- Smooth transitions: 200-300ms
+- TailwindCSS ONLY - avoid custom CSS
+- 60fps animations required
+- Responsive hover states
+
+## Performance Requirements
+- Bundle size: <15MB
+- Startup time: <500ms
+- RAM usage: <50MB idle
+- Smooth mouse automation
+- No blocking operations in UI
+
+## Development Workflow
+1. Frontend changes: React components in src/
+2. Backend changes: Rust code in src-tauri/src/
+3. Test with: npm run tauri:dev
+4. Build with: npm run tauri:build
+
+## Git Commit Messages
+- feat: New feature
+- fix: Bug fix
+- perf: Performance improvement
+- docs: Documentation
+- style: UI/styling changes
+- refactor: Code refactoring
+
+## Testing
+- Manual testing for mouse automation
+- Unit tests for algorithms
+- Integration tests for Tauri commands
+
+## Security
+- Validate all user inputs
+- Sandbox mouse automation
+- No unsafe Rust unless absolutely necessary
+- Review all dependencies
