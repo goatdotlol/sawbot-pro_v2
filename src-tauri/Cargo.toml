@@ -3,7 +3,7 @@ name = "sawbot-pro"
 version = "2.0.0"
 description = "Professional Drawing Automation Tool"
 authors = ["SawBot Team"]
-license = "MIT"
+license = "GPL-3.0-or-later"
 repository = ""
 edition = "2021"
 
